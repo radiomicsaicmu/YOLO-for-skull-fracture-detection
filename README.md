@@ -1,1 +1,1 @@
-# YOLO-for-skull-fracture-detection
+# YOLO for Skull Fracture Detection
